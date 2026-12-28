@@ -1,0 +1,9 @@
+以下是通过授权的结构化动作摘要（仅文本，不含原始视频、图片或身份信息）。请分析并仅返回符合 Schema 的 JSON。
+
+<vangle_input_json>
+{{INPUT_JSON}}
+</vangle_input_json>
+
+<vangle_schema>
+{{SCHEMA_JSON}}
+</vangle_schema>

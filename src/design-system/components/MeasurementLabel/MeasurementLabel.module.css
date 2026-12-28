@@ -1,0 +1,4 @@
+.label { display: inline-flex; align-items: baseline; gap: 5px; padding: 3px 8px; border: 1px solid color-mix(in srgb, var(--primary) 38%, var(--border)); border-radius: 7px; background: color-mix(in srgb, var(--sunken) 82%, var(--primary)); color: var(--text); font-size: 11px; line-height: 1.4; white-space: nowrap; }
+.name { color: var(--primary-strong); font-weight: 620; }
+.value { font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-weight: 600; }
+.na { color: var(--muted); }

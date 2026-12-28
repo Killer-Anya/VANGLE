@@ -1,0 +1,4 @@
+.athlete { display: grid; gap: 13px; }
+.row { display: grid; grid-template-columns: 1fr 150px; gap: 10px; align-items: end; }
+.note { font-size: 11px; color: var(--muted); line-height: 1.55; }
+@media (max-width: 520px) { .row { grid-template-columns: 1fr; } }

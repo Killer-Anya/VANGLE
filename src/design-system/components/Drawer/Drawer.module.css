@@ -1,0 +1,5 @@
+.drawer { width: min(420px, 100vw); height: 100dvh; max-height: 100dvh; margin: 0 0 0 auto; border: 0; border-left: 1px solid var(--border); border-radius: var(--radius-lg) 0 0 var(--radius-lg); background: var(--surface); color: var(--text); box-shadow: var(--shadow-pop); padding: 0; overflow: hidden; }
+.drawer::backdrop { background: var(--scrim); backdrop-filter: blur(6px); }
+.drawer[open] { display: flex; animation: slide var(--dur) var(--ease); }
+@keyframes slide { from { transform: translateX(100%); } to { transform: translateX(0); } }
+@media (max-width: 560px) { .drawer { border-radius: 22px 0 0 22px; width: min(360px, 92vw); } }

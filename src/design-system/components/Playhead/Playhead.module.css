@@ -1,0 +1,2 @@
+.playhead { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--primary); pointer-events: none; z-index: 12; transform: translateX(-.5px); }
+.handle { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 10px; height: 12px; border-radius: 3px 3px 6px 6px; background: var(--primary); box-shadow: 0 2px 8px rgba(0, 0, 0, .3); }

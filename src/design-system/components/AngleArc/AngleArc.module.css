@@ -1,0 +1,2 @@
+.arc { fill: none; stroke: var(--primary); stroke-width: 2; stroke-linecap: round; }
+.label { fill: var(--text); font: 600 10px var(--font-mono); }

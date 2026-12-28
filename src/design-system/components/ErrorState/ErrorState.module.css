@@ -1,0 +1,6 @@
+.error { display: flex; align-items: flex-start; gap: 12px; padding: 16px 18px; border: 1px solid color-mix(in srgb, var(--error) 42%, var(--border)); border-radius: var(--radius-md); background: color-mix(in srgb, var(--error) 8%, var(--surface)); }
+.mark { flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: color-mix(in srgb, var(--error) 22%, transparent); color: var(--error); font-weight: 800; font-size: 13px; margin-top: 2px; }
+.error h3 { font-family: var(--font-sans); font-size: 14px; line-height: 1.4; }
+.error p { margin-top: 4px; color: var(--muted); font-size: 12.5px; line-height: 1.6; }
+.error > div { flex: 1; min-width: 0; }
+.code { color: var(--faint) !important; font-size: 11px !important; margin-top: 6px !important; word-break: break-word; }

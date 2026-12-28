@@ -1,0 +1,41 @@
+{
+  "name": "vangle",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "VANGLE 球解 — local-first volleyball motion analysis PWA",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build && node scripts/build-sw.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:server": "node --test server/tests/*.test.mjs",
+    "test:e2e": "playwright test",
+    "server": "node server/index.mjs",
+    "models": "node scripts/fetch-models.mjs",
+    "copy-wasm": "node scripts/copy-wasm.mjs",
+    "postinstall": "node scripts/copy-wasm.mjs",
+    "check": "npm run test && npm run test:server && npm run build"
+  },
+  "dependencies": {
+    "@litertjs/core": "2.6.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router-dom": "7.18.8"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "typescript": "5.9.3",
+    "vite": "8.4.5",
+    "vitest": "5.1.2"
+  }
+}

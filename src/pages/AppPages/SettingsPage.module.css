@@ -1,0 +1,62 @@
+.page {
+  width:min(var(--page-width), 940px);
+  margin:clamp(24px, 4vw, 56px) auto 68px;
+  display:grid;
+  grid-template-columns:minmax(190px, 1fr) minmax(0, 2.35fr);
+  gap:clamp(32px, 6vw, 94px);
+  align-items:start;
+}
+.page h1 {font-size:clamp(29px, 3.3vw, 42px); font-weight:720; letter-spacing:-.04em}
+.page a {text-decoration:none; color:var(--text)}
+.shortcuts {margin-top:25px; display:grid; gap:4px; justify-items:start}
+.shortcuts a,.link,.links a {
+  display:inline-flex; align-items:center; gap:9px; min-height:44px;
+  font-size:14px; font-weight:560; transition:color .16s,transform .2s var(--ease);
+}
+.shortcuts a {padding:0 12px; margin-left:-12px; border-radius:12px}
+.shortcuts a:active,.links a:active,.link:active {transform:scale(.965)}
+.content {display:grid; gap:30px; min-width:0}
+.section {position:relative; display:grid; gap:16px; margin:0; padding:0 0 24px; border-bottom:1px solid var(--border-soft); min-width:0}
+.section:last-child:not(fieldset) {padding-bottom:0; border:0}
+.section legend,.section h2 {font-size:20px; font-weight:680; line-height:1.4; padding:0}
+.section legend {margin-bottom:16px}
+.section p,.warning p,.row small {color:var(--muted); font-size:13px; line-height:1.75}
+.section p a {margin-inline:4px; text-decoration:underline}
+.row,.device summary,.facts>div {display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; font-size:14px; font-weight:560}
+.row small {font-weight:420}
+.columns {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.usage,.warning {display:grid; gap:10px}
+.usage meter {width:100%; height:7px; background:var(--sunken); border:0; border-radius:8px; overflow:hidden}
+.usage meter::-webkit-meter-bar {background:var(--sunken); border:0}
+.usage meter::-webkit-meter-optimum-value {background:var(--accent)}
+.usage meter::-moz-meter-bar {background:var(--accent)}
+.device summary {list-style:none; min-height:44px; font-size:13px; color:var(--muted)}
+.device summary::-webkit-details-marker {display:none}
+.device summary svg {transition:transform .24s var(--ease)}
+.device[open] summary svg {transform:rotate(180deg)}
+.facts {display:grid; gap:8px; margin:4px 0 0; padding:18px; border-radius:16px; background:var(--sunken)}
+.facts>div {font-size:13px; font-weight:480}
+.facts dd {margin:0; color:var(--muted)}
+.links {display:flex; gap:0 24px; flex-wrap:wrap}
+@media(hover:hover) {
+  .shortcuts a:hover {background:var(--sunken)}
+  .links a:hover,.link:hover {text-decoration:underline}
+}
+@media(max-width:740px) {
+  .page {grid-template-columns:minmax(0,1fr); gap:28px; margin-bottom:42px}
+  .shortcuts {display:flex; gap:6px; margin-top:18px; flex-wrap:wrap}
+  .shortcuts a {flex:auto; justify-content:center; background:var(--sunken); margin:0; padding:0 7px; gap:5px; font-size:13px}
+  .content {gap:24px}
+  .section h2,.section legend {font-size:18px}
+  .links {gap:0 16px}
+  .columns {gap:10px; grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+}
+@media(max-width:399px){
+  .shortcuts a svg {display:none}
+  .columns {grid-template-columns:minmax(0,1fr)}
+}
+.section select + span {font-size:0; width:7px; height:7px; right:16px; border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:translateY(-75%) rotate(45deg)}
+@media(max-width:740px){
+  .shortcuts a:only-child {flex:none; background:none; margin-left:-8px}
+  .shortcuts a:only-child svg {display:block}
+}

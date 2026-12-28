@@ -1,0 +1,6 @@
+.card { display: grid; gap: 11px; padding: 15px 16px; border: 1px solid color-mix(in srgb, var(--primary) 30%, var(--border)); border-radius: var(--radius-md); background: color-mix(in srgb, var(--primary) 6%, var(--surface)); }
+.head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.stage { font-size: 13px; font-weight: 650; }
+.detail { margin-top: 3px; font-size: 11.5px; color: var(--muted); line-height: 1.55; }
+.meta { display: flex; justify-content: space-between; gap: 10px; color: var(--faint); font: 10px/1.5 var(--font-mono); }
+.actions { display: flex; justify-content: flex-end; }

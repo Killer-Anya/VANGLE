@@ -1,0 +1,13 @@
+.stack { position: fixed; left: 50%; bottom: calc(22px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 200; display: flex; flex-direction: column; align-items: center; gap: 8px; width: min(540px, calc(100vw - 24px)); pointer-events: none; }
+.toast { display: flex; align-items: center; gap: 12px; width: 100%; padding: 11px 12px 11px 16px; border: 1px solid var(--border-strong); border-radius: 15px; background: var(--raised); color: var(--text); box-shadow: var(--shadow-pop); font-size: 13px; line-height: 1.5; pointer-events: auto; animation: toast-in var(--dur) var(--ease); }
+.dot { flex: none; width: 7px; height: 7px; border-radius: 50%; background: var(--success); }
+.error .dot { background: var(--error); }
+.info .dot { background: var(--reference); }
+.message { flex: 1; min-width: 0; }
+.action { flex: none; border: 0; padding: 6px 10px; border-radius: 8px; background: var(--primary); color: var(--on-primary); font-size: 12px; font-weight: 700; }
+.dismiss { flex: none; color: var(--muted); background: none; border: 0; padding: 4px 6px; font-size: 14px; }
+.error { border-color: color-mix(in srgb, var(--error) 40%, var(--border)); }
+@keyframes toast-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 900px) {
+  .stack { bottom: calc(76px + env(safe-area-inset-bottom, 0px)); width: calc(100vw - 22px); }
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "currency": "USD",
+  "unit": "micros_per_million_tokens",
+  "note": "金额以整数微美元存储（1 USD = 1,000,000 micros）。平台费 = 官方 API 成本 × 20%，向上取整到 1 微美元。这是运营加价，不是毛利率，也不是已验证成本。",
+  "markupBps": 2000,
+  "rounding": "half-up? no: 每一项成本向上取整到 1 微美元；平台费对 API 成本向上取整到 1 微美元",
+  "pricingUpdatedAt": "2026-12-22T00:00:00Z",
+  "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+  "sourceAccessedAt": "2026-12-22",
+  "verified": true,
+  "currencyNote": "官方价以美元/百万 Token 标价。人民币汇率与支付通道未核实，因此 MVP 只展示 USD 微额，不进行人民币扣款。",
+  "exchangeRate": null,
+  "peakPolicy": {
+    "description": "官方：峰时为 UTC 周一至周五 01:00–04:00 与 06:00–10:00，排除中国法定节假日；其余时段半价。MVP 预估与实际模拟结算保守采用峰时价；节假日日历与真实扣款通道未审核前不得正式收费。",
+    "usePeakAlwaysForCharging": true
+  },
+  "providers": {
+    "deepseek": {
+      "displayName": "DeepSeek",
+      "baseUrl": "https://api.deepseek.com",
+      "apiFormat": "openai-chat",
+      "currency": "USD",
+      "priceSource": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "pricingUpdatedAt": "2026-12-22T00:00:00Z",
+      "models": {
+        "deepseek-flash": {
+          "displayName": "DeepSeek V4.1 Flash",
+          "modelVersion": "DeepSeek-V4.1-Flash-1214",
+          "inputTypes": ["text"],
+          "vision": true,
+          "peak": { "cacheHitMicrosPerMillion": 6000, "cacheMissMicrosPerMillion": 300000, "outputMicrosPerMillion": 1200000 },
+          "offPeak": { "cacheHitMicrosPerMillion": 3000, "cacheMissMicrosPerMillion": 150000, "outputMicrosPerMillion": 600000 },
+          "contextLength": 1000000,
+          "maxOutput": 384000
+        },
+        "deepseek-v4-pro": {
+          "displayName": "DeepSeek V4 Pro",
+          "modelVersion": "DeepSeek-V4-Pro-0813",
+          "inputTypes": ["text"],
+          "vision": false,
+          "peak": { "cacheHitMicrosPerMillion": 44000, "cacheMissMicrosPerMillion": 1320000, "outputMicrosPerMillion": 3960000 },
+          "offPeak": { "cacheHitMicrosPerMillion": 22000, "cacheMissMicrosPerMillion": 660000, "outputMicrosPerMillion": 1980000 },
+          "contextLength": 1000000,
+          "maxOutput": 384000
+        }
+      }
+    }
+  },
+  "unverifiedProviders": {
+    "openai": { "reason": "官方价未在本次构建中核实；仅允许 BYOK 直连或配置后启用。" },
+    "gemini": { "reason": "官方价未核实；未启用平台代付。" },
+    "anthropic": { "reason": "官方价未核实；未启用平台代付。" },
+    "custom": { "reason": "合规自定义厂商必须由运营者配置 HTTPS 白名单与定价后才可启用。" }
+  }
+}

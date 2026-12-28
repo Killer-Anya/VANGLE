@@ -1,0 +1,6 @@
+.wrap { position: relative; display: inline-flex; }
+.bubble { position: absolute; left: 50%; bottom: calc(100% + 9px); transform: translate(-50%, 4px); z-index: 40; width: max-content; max-width: 240px; padding: 7px 10px; border-radius: 8px; background: var(--raised); border: 1px solid var(--border); color: var(--text); font: 500 11.5px/1.5 var(--font-sans); box-shadow: var(--shadow-soft); opacity: 0; pointer-events: none; transition: opacity var(--dur-fast), transform var(--dur-fast); text-align: left; }
+.wrap:hover .bubble, .wrap:focus-within .bubble { opacity: 1; transform: translate(-50%, 0); }
+.bottom .bubble { bottom: auto; top: calc(100% + 9px); }
+.left .bubble { left: auto; right: 0; transform: translate(0, 4px); }
+.left:hover .bubble, .left:focus-within .bubble { transform: translate(0, 0); }

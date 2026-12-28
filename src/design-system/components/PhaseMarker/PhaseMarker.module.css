@@ -1,0 +1,7 @@
+.phase { position: absolute; top: 0; display: flex; align-items: center; height: 100%; padding: 0 4px; border-radius: 3px; border: 1px solid transparent; color: var(--text); font-size: 8.5px; font-weight: 650; line-height: 1; overflow: hidden; white-space: nowrap; box-sizing: border-box; }
+.approach { background: color-mix(in srgb, var(--secondary) 25%, transparent); border-color: color-mix(in srgb, var(--secondary) 44%, transparent); }
+.brake { background: color-mix(in srgb, var(--accent) 25%, transparent); border-color: color-mix(in srgb, var(--accent) 44%, transparent); }
+.jump { background: color-mix(in srgb, var(--primary) 26%, transparent); border-color: color-mix(in srgb, var(--primary) 48%, transparent); }
+.swing { background: color-mix(in srgb, var(--reference) 25%, transparent); border-color: color-mix(in srgb, var(--reference) 44%, transparent); }
+.hit { background: color-mix(in srgb, var(--primary) 42%, transparent); border-color: var(--primary); color: var(--primary-strong); }
+.land { background: color-mix(in srgb, var(--error) 20%, transparent); border-color: color-mix(in srgb, var(--error) 40%, transparent); }

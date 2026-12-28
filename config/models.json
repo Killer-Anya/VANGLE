@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "note": "VANGLE · MediaPipe 派生权重，保留 16 个身体点，另有四个用于跟踪裁区的标量。",
+  "runtime": {
+    "package": "@litertjs/core",
+    "version": "2.6.0",
+    "wasmDir": "/models/litert/"
+  },
+  "tiers": {
+    "lite": {
+      "label": "Lite",
+      "role": "默认 · 快速",
+      "detail": "MediaPipe Pose Landmarker Lite · VANGLE 16",
+      "path": "/models/pose/body16_lite.tflite",
+      "bytes": 2518668,
+      "sha256": "7060bb10768851b8d90f09105602e86f348a2724e3eab0f43a0e4a3766661a4a",
+      "source": "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/latest/pose_landmarker_lite.task",
+      "downloadedAt": "2026-12-22"
+    },
+    "standard": {
+      "label": "Standard",
+      "role": "平衡",
+      "detail": "MediaPipe Pose Landmarker Full · VANGLE 16",
+      "path": "/models/pose/body16_standard.tflite",
+      "bytes": 6000480,
+      "sha256": "daf069e1f6d4dff22e8e5f60f84997829776fe465095d71f88f8aad0fe8cb264",
+      "source": "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/latest/pose_landmarker_full.task",
+      "downloadedAt": "2026-12-22"
+    },
+    "precision": {
+      "label": "Precision",
+      "role": "精细 · 更慢",
+      "detail": "MediaPipe Pose Landmarker Heavy · VANGLE 16",
+      "path": "/models/pose/body16_precision.tflite",
+      "bytes": 27266124,
+      "sha256": "e9991c166bdbe570608b7b375611180962888095782086a1b6de93a3dc107a1f",
+      "source": "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_heavy/float16/latest/pose_landmarker_heavy.task",
+      "downloadedAt": "2026-12-22"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 18px; border: 1px solid transparent; border-radius: 13px; font-weight: 640; font-size: 14px; line-height: 1; letter-spacing: .005em; text-decoration: none; white-space: nowrap; transition: background var(--dur-fast) var(--ease), border-color var(--dur-fast), color var(--dur-fast), transform .2s var(--ease); corner-shape:superellipse(1.5); -webkit-tap-highlight-color: transparent; }
+.button:hover:not(:disabled) { transform: translateY(-1px); }
+.button:active:not(:disabled) { transform: scale(.965); }
+.button:disabled { opacity: .45; }
+.primary { background: var(--primary); color: var(--on-primary); box-shadow: none; }
+.primary:hover:not(:disabled) { background: var(--primary-strong); }
+.secondary { background: var(--raised); color: var(--text); border-color: var(--border); }
+.secondary:hover:not(:disabled) { border-color: var(--border-strong); background: color-mix(in srgb, var(--raised) 94%, var(--primary)); }
+.ghost { background: transparent; color: var(--muted); }
+.ghost:hover:not(:disabled) { color: var(--text); background: var(--chip-bg); }
+.outline { background: transparent; color: var(--text); border-color: var(--border-strong); }
+.outline:hover:not(:disabled) { border-color: var(--primary); color: var(--primary-strong); }
+.danger { background: color-mix(in srgb, var(--error) 18%, var(--surface)); color: var(--error); border-color: color-mix(in srgb, var(--error) 40%, var(--border)); }
+.danger:hover:not(:disabled) { background: color-mix(in srgb, var(--error) 26%, var(--surface)); }
+.sm { min-height: 36px; padding: 0 13px; font-size: 13px; border-radius:10px; gap: 6px; }
+.md { min-height: 44px; }
+.lg { min-height: 50px; padding: 0 24px; font-size: 15px; }
+.full { width: 100%; }
+.spinner { width: 14px; height: 14px; border-radius: 50%; border: 2px solid currentColor; border-right-color: transparent; animation: spin .75s linear infinite; flex: none; }
+@keyframes spin { to { transform: rotate(360deg); } }

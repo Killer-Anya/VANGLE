@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "provider": "deepseek",
+  "model": "deepseek-flash",
+  "maxOutputTokens": 1400,
+  "maxInputBytes": 20000,
+  "quoteTtlSeconds": 600,
+  "maxRequestsPerDevicePerDay": 8,
+  "globalEmergencyStop": true,
+  "inputTypes": ["structured-text"],
+  "rawVideoUpload": false,
+  "keyframeUploadRequiresSeparateConsent": true,
+  "paidLabel": "付费 AI / Paid AI",
+  "operator": {
+    "legalName": null,
+    "contactEmail": null,
+    "jurisdiction": null,
+    "refundPolicy": null,
+    "reviewedByCounsel": false
+  }
+}

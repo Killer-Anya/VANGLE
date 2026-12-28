@@ -1,0 +1,6 @@
+.source { display: grid; gap: 5px; padding: 11px 12px; border: 1px solid var(--border-soft); border-radius: var(--radius-sm); background: var(--sunken); font-size: 12px; }
+.head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.title { font-weight: 620; color: var(--text); }
+.locator { color: var(--muted); font-size: 11px; line-height: 1.5; word-break: break-word; }
+.meta { display: flex; flex-wrap: wrap; gap: 5px 10px; color: var(--faint); font-size: 10.5px; }
+.link { color: var(--reference); word-break: break-all; }

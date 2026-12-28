@@ -1,0 +1,13 @@
+.selector { display: grid; gap: 10px; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.hint { font-size: 11px; color: var(--muted); line-height: 1.55; }
+.tiers { display: grid; gap: 6px; }
+.tier { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; min-height: 44px; padding: 8px 10px; border: 1px solid var(--border-soft); border-radius: var(--radius-sm); background: transparent; text-align: left; color: var(--muted); }
+.tier:hover { border-color: var(--border-strong); color: var(--text); }
+.tier strong { display: block; font-size: 12px; font-weight: 650; color: var(--text); }
+.tier small { display: block; margin-top: 2px; font-size: 10px; color: var(--muted); }
+.selected { border-color: var(--primary); background: color-mix(in srgb, var(--primary) 9%, transparent); }
+.selected strong { color: var(--primary-strong); }
+.badge { flex: none; font-size: 9px; font-weight: 650; color: var(--muted); border: 1px solid var(--border); border-radius: var(--radius-pill); padding: 2px 6px; white-space: nowrap; }
+.auto .tier { cursor: default; opacity: .72; }
+.auto .selected { opacity: 1; }

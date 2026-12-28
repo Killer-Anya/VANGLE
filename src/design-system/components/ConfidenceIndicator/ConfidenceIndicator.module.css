@@ -1,0 +1,8 @@
+.confidence { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-size: 11px; line-height: 1.3; white-space: nowrap; }
+.bars { display: inline-flex; align-items: flex-end; gap: 2px; height: 11px; }
+.bar { width: 3px; border-radius: 1px; background: var(--border-strong); }
+.bar:nth-child(1) { height: 4px; } .bar:nth-child(2) { height: 7px; } .bar:nth-child(3) { height: 10px; }
+.high .bar { background: var(--success); } .high { color: var(--success); }
+.medium .bar:nth-child(-n+2) { background: var(--warning); } .medium { color: var(--warning); }
+.low .bar:nth-child(1) { background: var(--error); } .low { color: var(--error); }
+.value { font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-size: 10px; opacity: .85; }
